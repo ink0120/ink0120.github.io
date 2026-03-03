@@ -111,6 +111,15 @@ function displayProject(projectID) {
         const $projectDesc = $("<p>");
         const $gitHubLink  = $("<a>");
       if (projectID === "project1"){
+        $projectImage.attr("src", "AI-app.png");
+        $projectTitle.text("AI-friend");
+        $projectDesc.text("Tech stack: React+vite, TailwindCSS, Google Gemini API");
+        $gitHubLink
+            .attr("href", "https://github.com/ink0120/AI-friend")
+            .attr("title", "Link to github page.")
+            .text("Read more on GitHub!");
+
+      } else if (projectID === "project2"){
         $projectImage.attr("src", "Chemistry-Uno.jpeg");
         $projectTitle.text("Chemistry card game");
         $projectDesc.text("Skills: Python, SQL, Data structures, OOP");
@@ -118,9 +127,6 @@ function displayProject(projectID) {
             .attr("href", "https://github.com/ink0120/Chemistry-Uno")
             .attr("title", "Link to github page.")
             .text("Read more on GitHub!");
-
-      } else if (projectID === "project2"){
-         return true;
       } else if (projectID === "project3"){
          return true;
       }
